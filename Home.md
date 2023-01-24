@@ -54,7 +54,7 @@ Third you can choose which additional validation metrics you would like to compu
                
 4. Quality of Independent Component Analysis (ICA) decomposition using IClabel. This allows you to judge how much ASR has removed artifacts which are difficult to classify using ICA (labelled ‘unknown’ components) and how much of the data is comprised of brain activity.
 
-### Evaluate the results (plot data & validation metrics) and apply ASR cleaning
+### Evaluate the results & apply ASR cleaning
 
 After the data has been cleaned using ASR with the select set(s) of parameters, you can visualise the data before & after ASR, and plot the computed validation metrics.
 
