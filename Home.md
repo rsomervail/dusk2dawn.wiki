@@ -6,7 +6,7 @@ Dusk2Dawn allows you to easily clean whole-night sleep EEG using Artifact Subspa
 
 The other main benefit of Dusk2Dawn is that it allows you to easily and automatically run ASR several times with different sets of parameters (e.g. different levels of ASR severity) and easily test the effects of each run-through on your data, before choosing which final dataset to use for your analysis. This can be achieved by plotting the data before & after ASR superimposed and also by plotting a range of validation metrics including Slow-Wave amplitude & consistency and reduction of power in particular frequency bands. This functionality is fully implemented in the graphical interface of Dusk2Dawn, so that anyone can perform this validation regardless of programming ability. 
 
-Both of these features of Dusk2Dawn make it a useful tool to clean whole-night sleep EEG, or indeed any long EEG recordings.
+Together, these features of Dusk2Dawn make it a useful tool to clean whole-night sleep EEG, or indeed any long EEG recordings.
 
 An explanation of how ASR  works can be found on the github page for the clean_rawdata plugin for EEGLAB:  https://github.com/sccn/clean_rawdata/blob/master/README.md
 
