@@ -33,33 +33,29 @@ Download zip from GitHub, extract the folder and copy it into the plugins subfol
        
 3. You can now clean your data with ASR and explore the effects of ASR on your data before progressing to your analysis. Both of these steps can be performed in one click: Tools -> Dusk2Dawn -> Dusk2Dawn - Run all core functions
 
-	_Clean the data_
+### Clean the data
            
-        ◦ First you must choose the ASR parameters for the cleaning. The most important parameter here is the cutoff value. This determines the ASR severity, i.e. how much larger artifacts must be than signal to be removed by ASR, and is expressed in standard deviations (SD). In sleep we have found values from 30 to 45 SD are appropriate to avoid removing Slow Waves.
+First you must choose the ASR parameters for the cleaning. The most important parameter here is the cutoff value. This determines the ASR severity, i.e. how much larger artifacts must be than signal to be removed by ASR, and is expressed in standard deviations (SD). In sleep we have found values from 30 to 45 SD are appropriate to avoid removing Slow Waves.
           
-            ▪ You can vary up to 3 parameters in this screen by entering a range of values like this: 
+* You can vary up to 3 parameters in this screen by entering a range of values like this: 
               [ 30, 35, 40, 45 ]
               
-            ▪ Advanced settings can also be found by clicking the popup buttons, but for most users this is unnecessary.
+* Advanced settings can also be found by clicking the popup buttons, but for most users this is unnecessary.
            
-        ◦ Second, you must choose the ASR implementation. By default the data will be segmented by sleep stage and ASR performed in a sliding-window. You must specify the events in your dataset which correspond to sleep stages using the selection box. You can also vary the sliding window length and overlap, although the default settings are probably fine here.
+Second, you must choose the ASR implementation. By default the data will be segmented by sleep stage and ASR performed in a sliding-window. You must specify the events in your dataset which correspond to sleep stages using the selection box. You can also vary the sliding window length and overlap, although the default settings are probably fine here.
 
-        ◦ Third you can choose which additional validation metrics you would like to compute before & after cleaning. These include:
-            (1) How much variance ASR removed from the data (computed by default)
+Third you can choose which additional validation metrics you would like to compute before & after cleaning. These include:
+
+1. How much variance ASR removed from the data (computed by default)
+
+2. Power by frequency band
                
-            (2) Power by frequency band
+3. Slow-wave amplitude and consistency (here you can either select previously-loaded events in your dataset which correspond to SW events or automatically detect them in each dataset)
                
-            (3) Slow-wave amplitude and consistency (here you can either select previously-loaded events in your dataset which correspond to SW events or automatically detect them in each dataset)
-               
-            (4) Quality of Independent Component Analysis (ICA) decomposition using IClabel. This allows you to judge how much ASR has removed artifacts which are difficult to classify using ICA (labelled ‘unknown’ components) and how much of the data is comprised of brain activity.
+4. Quality of Independent Component Analysis (ICA) decomposition using IClabel. This allows you to judge how much ASR has removed artifacts which are difficult to classify using ICA (labelled ‘unknown’ components) and how much of the data is comprised of brain activity.
 
-	_Evaluate the results (plot data & validation metrics) and apply ASR cleaning_
+### Evaluate the results (plot data & validation metrics) and apply ASR cleaning
 
-    • After the data has been cleaned using ASR with the select set(s) of parameters, you can visualise the data before & after ASR, and plot the computed validation metrics 
+After the data has been cleaned using ASR with the select set(s) of parameters, you can visualise the data before & after ASR, and plot the computed validation metrics.
 
-    • Once you are happy with your ASR parameters you can apply the chosen ASR to your data and proceed with your analysis!
-
-
-***
-
-***
+Once you are happy with your ASR parameters you can apply the chosen ASR to your data and proceed with your analysis!
