@@ -14,23 +14,24 @@ An explanation of how ASR  works can be found on the github page for the clean_r
     * clean_rawdata plugin for EEGLAB (installed by default in recent versions) 
 
 # Installation
-1. Add EEGLAB to your MATLAB path with the command: 
-            addpath [directory where you saved EEGLAB] 
+1. Add EEGLAB to your MATLAB path with the command:   
+            addpath [directory where you saved EEGLAB]  
        e.g. addpath ‘C:\Toolbox\eeglab2022.1’
 
 2. Start EEGLAB with the command:  eeglab
 
-    3) Once EEGLAB is open you can install Dusk2Dawn using the built-in plugin manager by clicking: File -> Manage EEGLAB extensions and searching for “Dusk2Dawn”
+3. Once EEGLAB is open you can install Dusk2Dawn using the built-in plugin manager by clicking: File -> Manage EEGLAB extensions and searching for “Dusk2Dawn”
 
 Manual Installation: 
 Download zip from GitHub, extract the folder and copy it into the plugins subfolder of your eeglab directory.
 
 # How to use
-    1) First you must load your data into EEGLAB by either importing raw data (File -> Import data) or by loading an existing dataset (File -> Load existing dataset).
+
+1. First you must load your data into EEGLAB by either importing raw data (File -> Import data) or by loading an existing dataset (File -> Load existing dataset).
+
+2. Before performing ASR, your data must be appropriately high-pass filtered with a low cutoff of at least 0.5 Hz (Tools -> Filter the data -> Basic FIR filter). For more information about this step visit: https://github.com/sccn/clean_rawdata/blob/master/README.md
        
-    2) Before performing ASR, your data must be appropriately high-pass filtered with a low cutoff of at least 0.5 Hz (Tools -> Filter the data -> Basic FIR filter). For more information about this step visit: https://github.com/sccn/clean_rawdata/blob/master/README.md
-       
-    3) You can now clean your data with ASR and explore the effects of ASR on your data before progressing to your analysis. Both of these steps can be performed in one click: Tools -> Dusk2Dawn -> Dusk2Dawn - Run all core functions
+3. You can now clean your data with ASR and explore the effects of ASR on your data before progressing to your analysis. Both of these steps can be performed in one click: Tools -> Dusk2Dawn -> Dusk2Dawn - Run all core functions
 
 	_Clean the data_
            
