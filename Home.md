@@ -36,7 +36,7 @@ Download zip from GitHub, extract the folder and copy it into the plugins subfol
 3. You can now clean your data with ASR and explore the effects of ASR on your data before progressing to your analysis. Both of these steps can be performed in one click: Tools -> Dusk2Dawn -> Dusk2Dawn - Run all core functions
 
 ### Handling multiple datasets in a memory efficient way
-All functions in Dusk2Dawn can be run with multiple datasets selected so that you can run all your ASR cleaning & validation automatically at group-level and save yourself the extra time of manually running everything for each subject.
+All functions in Dusk2Dawn can be run with multiple datasets selected so that you can save yourself the extra time of manually running everything for each subject.
 
 **However**, since whole-night EEG is very memory intensive, to do this you must change your EEGLAB preferences so that only one dataset is stored in memory at a time.
 
