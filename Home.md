@@ -35,6 +35,17 @@ Download zip from GitHub, extract the folder and copy it into the plugins subfol
        
 3. You can now clean your data with ASR and explore the effects of ASR on your data before progressing to your analysis. Both of these steps can be performed in one click: Tools -> Dusk2Dawn -> Dusk2Dawn - Run all core functions
 
+### Handling multiple datasets in a memory efficient way
+All functions in Dusk2Dawn can be run with multiple datasets selected so that you can run all your ASR cleaning & validation automatically at group-level and save yourself the extra time of manually running everything for each subject.
+
+**However**, since whole-night EEG is very memory intensive, to do this you must change your EEGLAB preferences so that only one dataset is stored in memory at a time.
+
+To handle multiple datasets in a memory efficient way:
+
+1. Go to EEGLAB -> File -> Preferences, and check the box labelled "If set, keep at most one dataset in memory".
+
+2. Load multiple datasets and then go to EEGlab -> Datasets -> Select Multiple Datasets, before running Dusk2Dawn cleaning & validation functions.
+
 ### Clean the data
            
 First you must choose the ASR parameters for the cleaning. The most important parameter here is the cutoff value. This determines the ASR severity, i.e. how much larger artifacts must be than signal to be removed by ASR, and is expressed in standard deviations (SD). In sleep we have found values from 30 to 45 SD are appropriate to avoid removing Slow Waves.
