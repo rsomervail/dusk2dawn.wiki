@@ -10,6 +10,11 @@ Together, these features of Dusk2Dawn make it a useful tool to clean whole-night
 
 An explanation of how ASR  works can be found on the github page for the clean_rawdata plugin for EEGLAB:  https://github.com/sccn/clean_rawdata/blob/master/README.md
 
+## PLEASE CITE THE FOLLOWING PAPER ##
+Somervail R, Cataldi J, Stephan AM, Siclari F, Iannetti GD. 2023. 
+Dusk2Dawn: an EEGLAB plugin for automatic cleaning of whole-night sleep electroencephalogram using Artifact Subspace Reconstruction. 
+Sleep. 1–14.
+
 # Requirements 
     * MATLAB
     * EEGLAB 
